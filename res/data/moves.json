@@ -1,0 +1,14 @@
+{
+  "tackle":       { "name": "Charge",       "category": "physical", "power": 40, "accuracy": 100, "pp": 35, "rangeMin": 1, "rangeMax": 1 },
+  "quick_attack": { "name": "Vive-Attaque", "category": "physical", "power": 40, "accuracy": 100, "pp": 30, "rangeMin": 1, "rangeMax": 1 },
+  "bite":         { "name": "Morsure",      "category": "physical", "power": 60, "accuracy": 100, "pp": 25, "rangeMin": 1, "rangeMax": 1 },
+  "scratch":      { "name": "Griffe",       "category": "physical", "power": 40, "accuracy": 100, "pp": 35, "rangeMin": 1, "rangeMax": 1 },
+  "mach_punch":   { "name": "Mach Punch",   "category": "physical", "power": 40, "accuracy": 100, "pp": 30, "rangeMin": 1, "rangeMax": 1 },
+  "peck":         { "name": "Picpic",       "category": "physical", "power": 35, "accuracy": 100, "pp": 35, "rangeMin": 1, "rangeMax": 1 },
+  "astonish":     { "name": "Étonnement",   "category": "physical", "power": 30, "accuracy": 100, "pp": 15, "rangeMin": 1, "rangeMax": 1 },
+  "leafage":      { "name": "Feuillage",    "category": "physical", "power": 40, "accuracy": 100, "pp": 40, "rangeMin": 1, "rangeMax": 2 },
+  "swift":        { "name": "Météores",     "category": "special",  "power": 60, "accuracy": 100, "pp": 20, "rangeMin": 1, "rangeMax": 2 },
+  "water_gun":    { "name": "Pistolet à O", "category": "special",  "power": 40, "accuracy": 100, "pp": 25, "rangeMin": 1, "rangeMax": 2 },
+  "mud_slap":     { "name": "Coud'Boue",    "category": "special",  "power": 20, "accuracy": 100, "pp": 10, "rangeMin": 1, "rangeMax": 2 },
+  "ember":        { "name": "Flammèche",    "category": "special",  "power": 40, "accuracy": 100, "pp": 25, "rangeMin": 1, "rangeMax": 2 }
+}
